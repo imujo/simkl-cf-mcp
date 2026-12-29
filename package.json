@@ -1,0 +1,32 @@
+{
+  "name": "simkl-cf-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Remote MCP server for Simkl on Cloudflare Workers",
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "pnpm@9.15.9",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "wrangler dev",
+    "format": "biome check --write .",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "check": "biome check --error-on-warnings . && pnpm typecheck && pnpm test"
+  },
+  "dependencies": {
+    "@cloudflare/workers-oauth-provider": "^1.5.0",
+    "@modelcontextprotocol/server": "^2.6.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.12",
+    "@cloudflare/vitest-plugin": "^1.13.2",
+    "@cloudflare/workers-types": "^5.20261225.1",
+    "typescript": "~7.1.2",
+    "vitest": "~5.1.2",
+    "wrangler": "^4.177.0"
+  }
+}

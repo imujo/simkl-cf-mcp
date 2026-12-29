@@ -1,0 +1,7 @@
+# account_id and simkl_client_id can come from here or from env.sh (TF_VAR_*).
+# account_id      = "<Cloudflare account ID>"
+# simkl_client_id = "<client ID of your Simkl app>"
+zone_name = "example.com"
+hostname  = "simkl.example.com"
+# Leave empty until you have signed in once: a refused sign-in shows your account ID.
+allowed_users = []

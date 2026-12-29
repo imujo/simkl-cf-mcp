@@ -1,0 +1,3 @@
+# Create the bucket first: npx wrangler r2 bucket create simkl-mcp-tofu-state
+bucket = "simkl-mcp-tofu-state"
+key    = "simkl-mcp.tfstate"

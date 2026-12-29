@@ -1,0 +1,4 @@
+# Copy to .dev.vars for `pnpm dev`. Register a Simkl app with the redirect URI
+# http://localhost/callback (Simkl ignores the port on loopback hosts).
+SIMKL_CLIENT_ID=
+SIMKL_CLIENT_SECRET=
